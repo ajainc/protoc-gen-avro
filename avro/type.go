@@ -16,12 +16,12 @@ type NamedType interface {
 }
 
 func LogMsg(msg string, args ...any) {
-	fmt.Fprintf(os.Stderr, fmt.Sprintf(msg, args...))
+	fmt.Fprintf(os.Stderr, msg, args...)
 	fmt.Fprintln(os.Stderr)
 }
 
 func LogObj(arg any) {
-	fmt.Fprintf(os.Stderr, fmt.Sprintf("%v", arg))
+	fmt.Fprint(os.Stderr, arg)
 	fmt.Fprintln(os.Stderr)
 }
 
