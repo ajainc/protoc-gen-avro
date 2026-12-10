@@ -4,7 +4,7 @@ Generate Avro schemas from Protobuf files.
 
 ## Usage
 
-### Install using Golang 1.21+
+### Install using Go 1.26.12+
 
 Simply run the following command:
 
