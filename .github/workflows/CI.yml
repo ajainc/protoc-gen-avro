@@ -18,7 +18,7 @@ jobs:
     - name: Setup Go
       uses: actions/setup-go@v2
       with:
-        go-version: '1.21'
+        go-version: '1.26.12'
     - name: Install Protoc
       uses: arduino/setup-protoc@a8b67ba40b37d35169e222f3bb352603327985b6 # v2
     - run: git reset --hard
@@ -36,7 +36,7 @@ jobs:
     - name: Setup Go
       uses: actions/setup-go@v2
       with:
-        go-version: '1.21'
+        go-version: '1.26.12'
     - run: git reset --hard
     - run: git clean -f -d
     - name: Run GoReleaser

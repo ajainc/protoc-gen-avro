@@ -1,6 +1,6 @@
 module github.com/ajainc/protoc-gen-avro
 
-go 1.21.3
+go 1.26.12
 
 require (
 	github.com/iancoleman/orderedmap v0.3.0
